@@ -144,9 +144,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "7d5fa7bf6f36461fb517d7661295661c",
@@ -212,8 +212,8 @@
           "buildingArea": 96.6801,
           "usableArea": 74.8399,
           "layout": "2房2厅",
-          "pledgeStatus": 2,
-          "pledgeDesc": "已抵押",
+          "pledgeStatus": 0,
+          "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
           "pactStatus": 5,
@@ -356,13 +356,13 @@
           "buildingArea": 143.9916,
           "usableArea": 111.4637,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "8110d19e22d147ffae25ad17e03dd54d",
@@ -752,13 +752,13 @@
           "buildingArea": 96.6801,
           "usableArea": 74.8399,
           "layout": "2房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "16737e3a2ece4c1d8f4b1ff0192e0d28",
@@ -914,8 +914,8 @@
           "buildingArea": 96.9435,
           "usableArea": 75.0438,
           "layout": "3房2厅",
-          "pledgeStatus": 2,
-          "pledgeDesc": "已抵押",
+          "pledgeStatus": 0,
+          "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
           "pactStatus": 5,
@@ -1004,13 +1004,13 @@
           "buildingArea": 143.9916,
           "usableArea": 111.4637,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "7bdf34105e654dd7b2c5017289c91cac",
@@ -1112,13 +1112,13 @@
           "buildingArea": 143.9916,
           "usableArea": 111.4637,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "e4dac88856b34a6f880d46de25851dce",
@@ -1328,13 +1328,13 @@
           "buildingArea": 143.9916,
           "usableArea": 111.4637,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "151023f745f34a6a9da91bb0467ab19b",
@@ -1364,13 +1364,13 @@
           "buildingArea": 129.8284,
           "usableArea": 100.5,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "88f2501eeee94fb5babc262c32902ef1",
@@ -1454,13 +1454,13 @@
           "buildingArea": 96.9435,
           "usableArea": 75.0438,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "011ca7ce5e0643cc86aed6ee637b662d",
@@ -1508,13 +1508,13 @@
           "buildingArea": 96.6801,
           "usableArea": 74.8399,
           "layout": "2房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "7fce929d95bc48eca38e8812da3c74ea",
@@ -2084,13 +2084,13 @@
           "buildingArea": 129.7893,
           "usableArea": 100.4697,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "2a0b5f38754e49919485bae94046971f",
@@ -4352,13 +4352,13 @@
           "buildingArea": 74.1307,
           "usableArea": 57.3845,
           "layout": "2房1厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "d5957d5c34594b57a42bbcdd67968282",
@@ -4532,13 +4532,13 @@
           "buildingArea": 96.9255,
           "usableArea": 75.0299,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 3,
-          "status": "已签约",
-          "statusKey": "contracted"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "5b5b2aa9e989436cbfc2e23a37aa0619",
@@ -4956,9 +4956,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "c2baf187197041fd95e6348c9c8e8464",
@@ -5010,9 +5010,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 3,
+          "status": "已签约",
+          "statusKey": "contracted"
         },
         {
           "unitId": "6e27dd57c6f64756aeb78242a3458e1b",
@@ -5600,13 +5600,13 @@
           "buildingArea": 131.3783,
           "usableArea": 100.8925,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "d1a8aee1468e443a9064631310968044",
@@ -5708,13 +5708,13 @@
           "buildingArea": 131.3783,
           "usableArea": 100.8925,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "5dfeb9b50a5a499590c5cd1037554ed1",
@@ -5816,13 +5816,13 @@
           "buildingArea": 131.3783,
           "usableArea": 100.8925,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "3ae469fa26fe4837aec6106ad0afe2f1",
@@ -5924,13 +5924,13 @@
           "buildingArea": 131.3783,
           "usableArea": 100.8925,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "8e47eaea439049fcac5c0d1190fe6cb4",
@@ -5978,13 +5978,13 @@
           "buildingArea": 97.8607,
           "usableArea": 75.1525,
           "layout": "2房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "d4ed57f828614681868bc1512a506b32",
@@ -6140,13 +6140,13 @@
           "buildingArea": 131.3783,
           "usableArea": 100.8925,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "6e413afafe4648dba06ba75e03caca3b",
@@ -6248,13 +6248,13 @@
           "buildingArea": 131.3783,
           "usableArea": 100.8925,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "eb3b225505b74eecb919fb645882a60e",
@@ -6410,8 +6410,8 @@
           "buildingArea": 98.0476,
           "usableArea": 75.296,
           "layout": "3房2厅",
-          "pledgeStatus": 2,
-          "pledgeDesc": "已抵押",
+          "pledgeStatus": 0,
+          "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
           "pactStatus": 5,
@@ -6572,13 +6572,13 @@
           "buildingArea": 130.2845,
           "usableArea": 100.0525,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "8a62d9276c7942f9ad787d24f4fd988d",
@@ -6644,8 +6644,8 @@
           "buildingArea": 116.951,
           "usableArea": 89.813,
           "layout": "2房2厅",
-          "pledgeStatus": 2,
-          "pledgeDesc": "已抵押",
+          "pledgeStatus": 0,
+          "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
           "pactStatus": 5,
@@ -6698,13 +6698,13 @@
           "buildingArea": 130.2845,
           "usableArea": 100.0525,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "3bea2644f63e4583918bc7fd85ef1c41",
@@ -6716,8 +6716,8 @@
           "buildingArea": 74.9501,
           "usableArea": 57.5582,
           "layout": "2房1厅",
-          "pledgeStatus": 2,
-          "pledgeDesc": "已抵押",
+          "pledgeStatus": 0,
+          "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
           "pactStatus": 5,
@@ -6824,13 +6824,13 @@
           "buildingArea": 130.2845,
           "usableArea": 100.0525,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "b2f81630dfe74488be53074b53a48a71",
@@ -6954,9 +6954,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 3,
+          "status": "已签约",
+          "statusKey": "contracted"
         },
         {
           "unitId": "729d0b56cdae4153a83e218cdd52f442",
@@ -7076,13 +7076,13 @@
           "buildingArea": 130.2845,
           "usableArea": 100.0525,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "ad7127cef85e49d6ad4c4af7b292a5b2",
@@ -7094,8 +7094,8 @@
           "buildingArea": 74.9501,
           "usableArea": 57.5582,
           "layout": "2房1厅",
-          "pledgeStatus": 2,
-          "pledgeDesc": "已抵押",
+          "pledgeStatus": 0,
+          "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
           "pactStatus": 5,
@@ -7188,9 +7188,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "09a9a49bceb34287a43c1763320577e7",
@@ -7584,9 +7584,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "482feb1055dc4237bf7c19ac6a58cd7c",
@@ -7728,9 +7728,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 3,
-          "status": "已签约",
-          "statusKey": "contracted"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "149c9371bd8943a8931f2fbc7c4314ec",
@@ -8088,9 +8088,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "4ef3f85a3c294aed9a6c397730fc43ea",
@@ -8192,13 +8192,13 @@
           "buildingArea": 97.9942,
           "usableArea": 75.255,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "be3f881721ae4b72bb5c87cdd2a4b9b3",
@@ -8570,8 +8570,8 @@
           "buildingArea": 116.951,
           "usableArea": 89.813,
           "layout": "2房2厅",
-          "pledgeStatus": 2,
-          "pledgeDesc": "已抵押",
+          "pledgeStatus": 0,
+          "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
           "pactStatus": 5,
@@ -8750,13 +8750,13 @@
           "buildingArea": 131.3588,
           "usableArea": 100.8775,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "65944537a3094233be6bb5917d3eb5e4",
@@ -9362,13 +9362,13 @@
           "buildingArea": 97.9421,
           "usableArea": 75.215,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "548dfba01eb646d48e82a7253f4e3dab",
@@ -10808,13 +10808,13 @@
           "buildingArea": 108.9991,
           "usableArea": 85.0385,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "7d02947796ea4148b9acd407c5c1c755",
@@ -10934,13 +10934,13 @@
           "buildingArea": 108.9991,
           "usableArea": 85.0385,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "104ad2b8895847068374ed7d433d9a78",
@@ -10970,13 +10970,13 @@
           "buildingArea": 92.1331,
           "usableArea": 71.88,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "58f5ff32eadf4d9ebffe535f0dac1c9e",
@@ -11060,13 +11060,13 @@
           "buildingArea": 108.9991,
           "usableArea": 85.0385,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "c558264b14ac4138bf92c023f45f1ae6",
@@ -11096,13 +11096,13 @@
           "buildingArea": 92.1331,
           "usableArea": 71.88,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "55513cf2501d4487b3ed918117311681",
@@ -11186,13 +11186,13 @@
           "buildingArea": 108.9991,
           "usableArea": 85.0385,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "de8bd8d6982d4fbf8588ce8a98ed4ecb",
@@ -11222,13 +11222,13 @@
           "buildingArea": 92.1331,
           "usableArea": 71.88,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "60ac6d9375bb47a7a9b3fe6a49d6ce10",
@@ -11312,13 +11312,13 @@
           "buildingArea": 108.9991,
           "usableArea": 85.0385,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "e71f6b30870e4fc9bc04542936edfd62",
@@ -11352,9 +11352,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 3,
+          "status": "已签约",
+          "statusKey": "contracted"
         },
         {
           "unitId": "7ac4a99ee06a4f288ec9ec742b3f7b6a",
@@ -11478,9 +11478,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "ad60bbd502ac4e2f97f8277d165c00b0",
@@ -11564,13 +11564,13 @@
           "buildingArea": 108.9991,
           "usableArea": 85.0385,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "1a383d406d4541179df9de124c2b68e5",
@@ -11600,13 +11600,13 @@
           "buildingArea": 92.1331,
           "usableArea": 71.88,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 3,
-          "status": "已签约",
-          "statusKey": "contracted"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "08127abafad64a2cab6984bf65b55f1d",
@@ -11690,13 +11690,13 @@
           "buildingArea": 108.9991,
           "usableArea": 85.0385,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "7a95a4adc5ed4972bbd5b36e46bd9a41",
@@ -11726,13 +11726,13 @@
           "buildingArea": 92.1331,
           "usableArea": 71.88,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "79b40ef52a79415e8745dbd0ac72c811",
@@ -11816,13 +11816,13 @@
           "buildingArea": 108.9991,
           "usableArea": 85.0385,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "ae2ea85d3da441fcad1586da760071a2",
@@ -11852,13 +11852,13 @@
           "buildingArea": 92.1331,
           "usableArea": 71.88,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "3ea74b3a9abe4b1b979651ef27aacd71",
@@ -12072,9 +12072,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 3,
+          "status": "已签约",
+          "statusKey": "contracted"
         },
         {
           "unitId": "0af5d12add57443594ad2413e78dfd0b",
@@ -12104,13 +12104,13 @@
           "buildingArea": 92.1331,
           "usableArea": 71.88,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "13ec6666b300494483da80fb1d1ffeb7",
@@ -12194,13 +12194,13 @@
           "buildingArea": 108.9991,
           "usableArea": 85.0385,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "f730324cfa7046fbb50047b6746db9a2",
@@ -12230,13 +12230,13 @@
           "buildingArea": 92.1331,
           "usableArea": 71.88,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "477f6f5f187648259c10528c713ac890",
@@ -12320,13 +12320,13 @@
           "buildingArea": 108.9991,
           "usableArea": 85.0385,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "cd779364f1db457b93d9a675c3dbf41e",
@@ -12360,9 +12360,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "5f334804cc124aed87ed8cdb935698b5",
@@ -12482,13 +12482,13 @@
           "buildingArea": 92.1331,
           "usableArea": 71.88,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "858d173795344253b82700487ee1f923",
@@ -12626,13 +12626,13 @@
           "buildingArea": 108.9267,
           "usableArea": 84.982,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "b321f58b11b84c40abe095134b8fa478",
@@ -12662,13 +12662,13 @@
           "buildingArea": 92.1331,
           "usableArea": 71.88,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "fcb57cb0c1c943e4b48f8ee1a92a33b2",
@@ -12756,9 +12756,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 3,
+          "status": "已签约",
+          "statusKey": "contracted"
         },
         {
           "unitId": "df3f5b02b0b04dc29a51cabbd03d62c2",
@@ -12792,9 +12792,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "ae0dd7357357448a834ce6bbad892ed2",
@@ -12914,13 +12914,13 @@
           "buildingArea": 92.1331,
           "usableArea": 71.88,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "c0ef59baca424aed9d6046cf6a59e01c",
@@ -13040,13 +13040,13 @@
           "buildingArea": 92.1331,
           "usableArea": 71.88,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "661f725dfca042169bf2b280b7563d54",
@@ -13170,9 +13170,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 3,
+          "status": "已签约",
+          "statusKey": "contracted"
         },
         {
           "unitId": "9d0030c3e2024e0f8027a75b2a2faaa6",
@@ -13292,13 +13292,13 @@
           "buildingArea": 92.1331,
           "usableArea": 71.88,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 2,
-          "status": "已认购",
-          "statusKey": "subscribed"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "2bb4568150f3423fbf0e6804b4e30b0d",
@@ -13418,13 +13418,13 @@
           "buildingArea": 92.1331,
           "usableArea": 71.88,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "cf36bb91ef534209ab39d0f8bcb09dbc",
@@ -13548,9 +13548,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 3,
+          "status": "已签约",
+          "statusKey": "contracted"
         },
         {
           "unitId": "459dfbf94dbd4f9890fc63b08fe80db0",
@@ -13638,9 +13638,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 3,
+          "status": "已签约",
+          "statusKey": "contracted"
         },
         {
           "unitId": "0278511001a14e5783942e7dfc52d348",
@@ -13986,9 +13986,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "7b25aec137cd4c3c9d50349f775f9ba9",
@@ -14072,13 +14072,13 @@
           "buildingArea": 142.5355,
           "usableArea": 112.105,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "9efd6aca253e4b579ae671f5949d842a",
@@ -14144,13 +14144,13 @@
           "buildingArea": 128.3938,
           "usableArea": 100.9825,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 2,
-          "status": "已认购",
-          "statusKey": "subscribed"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "66b50a9b55cd4838a311ae1ec799e024",
@@ -14162,13 +14162,13 @@
           "buildingArea": 142.5355,
           "usableArea": 112.105,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "bce986ac9510402583292902eb7982dd",
@@ -14252,13 +14252,13 @@
           "buildingArea": 142.5355,
           "usableArea": 112.105,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "8d273a4b71264ef8987473b506764eaf",
@@ -14342,13 +14342,13 @@
           "buildingArea": 142.5355,
           "usableArea": 112.105,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "500bd5948fd0430691135c4893ae10c7",
@@ -14432,13 +14432,13 @@
           "buildingArea": 142.5355,
           "usableArea": 112.105,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 3,
-          "status": "已签约",
-          "statusKey": "contracted"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "ad6dfd405e3d4655b4f157a22a0221d6",
@@ -14886,9 +14886,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "af23f085c6a740d8908992c36c4aec9b",
@@ -15080,13 +15080,13 @@
           "buildingArea": 142.8851,
           "usableArea": 112.38,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "9379c3f387a14f31a84c1a579dcecabd",
@@ -15372,9 +15372,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "aa32c4c7dbd84ea0b0bac10c9ee06e70",
@@ -15494,13 +15494,13 @@
           "buildingArea": 142.7649,
           "usableArea": 112.2855,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "0e07c813f59241fe92d6b66bc86e7d92",
@@ -15764,13 +15764,13 @@
           "buildingArea": 115.0582,
           "usableArea": 90.494,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "d6adea4460d843f78c2b51ec3be76810",
@@ -15858,9 +15858,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 3,
+          "status": "已签约",
+          "statusKey": "contracted"
         },
         {
           "unitId": "63a9691cc385478586e4bae718a0ae8d",
@@ -15890,13 +15890,13 @@
           "buildingArea": 115.0582,
           "usableArea": 90.494,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "deeca9047c1d4d1dbac1504e1fc6464e",
@@ -15998,13 +15998,13 @@
           "buildingArea": 142.7649,
           "usableArea": 112.2855,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "03e54fab332e4cc4b5ac15977055ad8f",
@@ -16124,13 +16124,13 @@
           "buildingArea": 142.7649,
           "usableArea": 112.2855,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "5a36b103d9e64af3adae69e656f659ac",
@@ -16394,13 +16394,13 @@
           "buildingArea": 115.0582,
           "usableArea": 90.494,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "b80211dc5ba0499b91c1b21b85b8d7a8",
@@ -16646,13 +16646,13 @@
           "buildingArea": 115.0582,
           "usableArea": 90.494,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "4c8f247bdc634ce9b0737ee2fde4a143",
@@ -16880,13 +16880,13 @@
           "buildingArea": 142.7649,
           "usableArea": 112.2855,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "15edd0b45fc248ba84749c33c7155c75",
@@ -17312,13 +17312,13 @@
           "buildingArea": 115.0582,
           "usableArea": 90.494,
           "layout": "3房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "6d4f86a17e4c4feb9a6b1e020b6d6fd7",
@@ -17420,13 +17420,13 @@
           "buildingArea": 142.7827,
           "usableArea": 112.2995,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "13c029e10c4a4efa880484c3235db709",
@@ -17474,8 +17474,8 @@
           "buildingArea": 87.0464,
           "usableArea": 68.4625,
           "layout": "3房2厅",
-          "pledgeStatus": 2,
-          "pledgeDesc": "已抵押",
+          "pledgeStatus": 0,
+          "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
           "pactStatus": 5,
@@ -17532,9 +17532,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "3f3db40501a14a1697d10b4e0a5841c5",
@@ -17658,9 +17658,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "853c9073468846f3b5ba7e1d729f5e57",
@@ -17780,13 +17780,13 @@
           "buildingArea": 128.69,
           "usableArea": 101.2155,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "72dc1405e99a42c5b9790c2361567457",
@@ -17906,13 +17906,13 @@
           "buildingArea": 128.69,
           "usableArea": 101.2155,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "be8fe187a5754afca1176af209e15a29",
@@ -18032,13 +18032,13 @@
           "buildingArea": 128.69,
           "usableArea": 101.2155,
           "layout": "4房2厅",
-          "pledgeStatus": 0,
-          "pledgeDesc": "无抵押",
+          "pledgeStatus": 2,
+          "pledgeDesc": "已抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "60a3f4e8977648ef9c54fc5354a96b7c",
@@ -18162,9 +18162,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 3,
+          "status": "已签约",
+          "statusKey": "contracted"
         },
         {
           "unitId": "3fa2f7600366460aa57c89cb1deb6aa5",
@@ -18270,9 +18270,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "58d633ed9d6d405ba14096b926460580",
@@ -18360,9 +18360,9 @@
           "pledgeDesc": "无抵押",
           "closed": false,
           "preSellStatus": 1,
-          "pactStatus": 1,
-          "status": "预售可售",
-          "statusKey": "presale"
+          "pactStatus": 5,
+          "status": "已备案",
+          "statusKey": "registered"
         },
         {
           "unitId": "bfb0695c15fd4a92b2784deaf5fc9fcf",
@@ -18512,7 +18512,7 @@
     }
   },
   "meta": {
-    "fetched": "2026-07-25 21:27:13 CST",
+    "fetched": "2026-12-27 11:48:45 CST",
     "source": "广州市住房和城乡建设局 zfcj.gz.gov.cn"
   }
 }
